@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background: #f4f4f4;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background:black;
+    color: white;
+    padding: 15px 30px;
+    font-size: larger;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  
+}
+
+header input {
+    padding: 8px;
+    border-radius: 4px;
+    border: none;
+}
+
+/* Banner */
+.banner img {
+    width: 100%;
+    height: auto;
+}
+
+/* Welcome Section */
+.welcome {
+    background: black;
+    text-align:center;
+    padding: 30px;
+    color: antiquewhite;
+}
+
+.welcome h2 {
+    color: whitesmoke;
+    margin-bottom: 15px;
+}
+
+/* Gallery */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin: 20px;
+}
+
+.gallery-item {
+    flex: 1 1 30%;
+    height: 200px;
+    background-size: cover;
+    background-position: center;
+    margin: 10px;
+    position: relative;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.caption {
+    position: absolute;
+    bottom: 10px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    color: white;
+    background: rgba(0, 0, 0, 0.6);
+    padding: 8px 0;
+    font-weight: bold;
+}
+
+/* Content Sections */
+.content-section {
+    display: flex;
+    align-items: center;
+    padding: 30px;
+    background:black;
+    color: antiquewhite;
+}
+
+.content-section.reverse {
+    flex-direction: row-reverse;
+}
+
+.content-section img {
+    width: 50%;
+    border-radius: 8px;
+    margin-right: 20px;
+}
+
+.content-section.reverse img {
+    margin-right: 0;
+    margin-left: 20px;
+}
+
+.text {
+    width: 50%;
+}
+
+/* Footer */
+footer {
+    background:white;
+    color: black;
+    
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
